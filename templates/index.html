@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Progreso Fútbol</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="contenedor">
+
+        <h1>⚽ Mi Progreso Fútbol</h1>
+        <p class="subtitulo">Registro personal de entrenamiento</p>
+
+        <div class="tarjeta">
+
+            <h2>📊 Estadísticas</h2>
+
+            <p id="totalEntrenamientos">Entrenamientos: 0</p>
+
+            <p id="totalSaltos">Saltos acumulados: 0</p>
+
+            <p id="totalMinutos">Minutos acumulados: 0</p>
+
+            <p id="ultimoPeso">Último peso: 0 kg</p>
+
+        </div>
+
+        <div class="tarjeta">
+
+            <label for="fecha">📅 Fecha</label>
+            <input id="fecha" type="date">
+
+            <label for="minutos">⏱️ Minutos de cuerda</label>
+            <input id="minutos" type="number" placeholder="Ej: 20">
+
+            <label for="saltos">🔢 Cantidad de saltos</label>
+            <input id="saltos" type="number" placeholder="Ej: 2500">
+
+            <label for="peso">⚖️ Peso (kg)</label>
+            <input id="peso" type="number" placeholder="Ej: 82">
+
+            <label for="estado">😊 ¿Cómo te sentiste?</label>
+            <select id="estado">
+                <option>Excelente</option>
+                <option>Bien</option>
+                <option>Cansado</option>
+                <option>Muy cansado</option>
+            </select>
+
+            <label for="observaciones">📝 Observaciones</label>
+            <textarea
+                id="observaciones"
+                rows="4"
+                placeholder="Ej: Me sentí rápido, jugué un partido, dolor en gemelos..."></textarea>
+
+            <br><br>
+
+            <button id="btnGuardar">💾 Guardar entrenamiento</button>
+
+            <button id="btnBorrar">🗑️ Borrar todos los entrenamientos</button>
+
+            <div id="listaEntrenamientos"></div>
+
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
